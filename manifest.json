@@ -1,0 +1,13 @@
+{
+  "name": "북극 사냥꾼 마을",
+  "short_name": "북극마을",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#cfe6f3",
+  "theme_color": "#7ec8e8",
+  "icons": [
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
+  ]
+}
